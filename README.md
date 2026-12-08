@@ -81,6 +81,8 @@ AIC aims for a non-commercial model, financial transparency and non-personal int
 - **DPGA**: [AIC Foundation](https://app.digitalpublicgoods.net/home)
 
 - **Lounge.ai**: [Nguyenductri](https://lounge.ai/@codelikec)
+
+- **Hugging Face**: [HuggingFace/AdaptiveIntelligenceCircleFoundation] (https://huggingface.co/AdaptiveIntelligenceCircle)
 ---
 
 ## 🧭 Vision & Philosophy
