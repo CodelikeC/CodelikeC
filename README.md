@@ -82,7 +82,7 @@ AIC aims for a non-commercial model, financial transparency and non-personal int
 
 - **Lounge.ai**: [Nguyenductri](https://lounge.ai/@codelikec)
 
-- **Hugging Face**: [HuggingFace/AdaptiveIntelligenceCircleFoundation] (https://huggingface.co/AdaptiveIntelligenceCircle)
+- **Hugging Face**: [HuggingFace/AdaptiveIntelligenceCircleFoundation](https://huggingface.co/AdaptiveIntelligenceCircle)
 ---
 
 ## 🧭 Vision & Philosophy
